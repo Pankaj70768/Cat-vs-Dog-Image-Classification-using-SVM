@@ -1,71 +1,81 @@
 # 🐱🐶 Cat vs Dog Image Classification using SVM
 
-A Machine Learning project that classifies **Cat** and **Dog** images using **Support Vector Machine (SVM)** and **Histogram of Oriented Gradients (HOG)** feature extraction.
+A Machine Learning project that classifies **Cat** and **Dog** images using **Support Vector Machine (SVM)** with **Histogram of Oriented Gradients (HOG)** feature extraction.
 
 ---
 
-## 📌 Project Overview
+## 📌 Overview
 
-This project uses classical Machine Learning techniques to classify images of cats and dogs.
-
-Instead of using Deep Learning, this project extracts HOG features from images and trains an SVM classifier for binary image classification.
+This project demonstrates a classical Machine Learning approach for binary image classification. Instead of using deep learning models like CNNs, it extracts **HOG (Histogram of Oriented Gradients)** features from images and trains an **SVM (Support Vector Machine)** classifier to distinguish between cats and dogs.
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-- ✅ Cat vs Dog Image Classification
-- ✅ HOG Feature Extraction
-- ✅ Support Vector Machine (SVM)
-- ✅ Image Prediction
-- ✅ Model Saving & Loading
-- ✅ Classification Report
-- ✅ Confusion Matrix Visualization
-- ✅ Interactive Image Selection
+* ✅ Cat vs Dog Image Classification
+* ✅ HOG Feature Extraction
+* ✅ Support Vector Machine (SVM)
+* ✅ Model Training & Prediction
+* ✅ Save & Load Trained Model
+* ✅ Interactive Image Selection
+* ✅ Classification Report
+* ✅ Confusion Matrix Visualization
 
 ---
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- OpenCV
-- NumPy
-- Scikit-learn
-- Scikit-image
-- Matplotlib
-- Seaborn
-- Joblib
+* Python
+* OpenCV
+* NumPy
+* Scikit-learn
+* Scikit-image
+* Matplotlib
+* Seaborn
+* Joblib
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 Cat-vs-Dog-Image-Classification-using-SVM
+│
+├── dataset/
+│   ├── training_set/
+│   └── test_set/
+│
+├── screenshots/
+│   ├── training_output.png
+│   ├── confusion_matrix.png
+│   ├── prediction_cat.png
+│   └── prediction_dog.png
 │
 ├── predict.py
 ├── svm_classifier.py
 ├── requirements.txt
 ├── README.md
 ├── sample_test.jpg
-├── .gitignore
-│
-└── dataset/
-    ├── training_set/
-    └── test_set/
+└── .gitignore
 ```
 
 ---
 
-## ⚙ Installation
+## ⚙️ Installation
 
-Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/Pankaj70768/Cat-vs-Dog-Image-Classification-using-SVM.git
 ```
 
-Install dependencies
+### Move into the project folder
+
+```bash
+cd Cat-vs-Dog-Image-Classification-using-SVM
+```
+
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -73,15 +83,27 @@ pip install -r requirements.txt
 
 ---
 
-## ▶ Train the Model
+## ▶️ Train the Model
 
 ```bash
 python svm_classifier.py
 ```
 
+The script will:
+
+* Load the training images
+* Extract HOG features
+* Train the SVM classifier
+* Display Accuracy
+* Generate Classification Report
+* Generate Confusion Matrix
+* Save the trained model as `svm_model.pkl`
+
 ---
 
 ## 🔍 Predict an Image
+
+Run:
 
 ```bash
 python predict.py
@@ -91,55 +113,57 @@ A file picker will open.
 
 Select any Cat or Dog image.
 
-The model predicts whether the image is a **Cat 🐱** or **Dog 🐶**.
+The trained model will predict whether the selected image is:
+
+* 🐱 Cat
+* 🐶 Dog
 
 ---
 
 ## 📊 Model Performance
 
-- Algorithm: Support Vector Machine (SVM)
-- Feature Extraction: Histogram of Oriented Gradients (HOG)
-- Accuracy: **~73–75%** (depends on train/test split)
+| Metric             |                        Value |
+| ------------------ | ---------------------------: |
+| Algorithm          | Support Vector Machine (SVM) |
+| Feature Extraction |                          HOG |
+| Accuracy           |                   **73–75%** |
+| Precision          |                     **0.74** |
+| Recall             |                     **0.73** |
+| F1 Score           |                     **0.73** |
+
+> Accuracy may vary slightly depending on the train-test split and selected images.
+
+---
+
+# 📸 Project Screenshots
+
+## 💻 Training Output
+
+![Training Output](screenshots/training_output.png)
 
 ---
 
 ## 📈 Confusion Matrix
 
-(Add your confusion matrix screenshot here)
-
-```
-screenshots/confusion_matrix.png
-```
+![Confusion Matrix](screenshots/confusion_matrix.png)
 
 ---
 
-## 🖼 Prediction Example
+## 🐱 Cat Prediction
 
-(Add your prediction screenshot here)
-
-```
-screenshots/prediction.png
-```
+![Cat Prediction](screenshots/prediction_cat.png)
 
 ---
 
-## 📜 Classification Report
+## 🐶 Dog Prediction
 
-```
-Precision : ~0.74
-
-Recall : ~0.73
-
-F1 Score : ~0.73
-
-Accuracy : ~73.5%
-```
+![Dog Prediction](screenshots/prediction_dog.png)
 
 ---
 
 ## 📦 Requirements
 
-```
+```text
 opencv-python
 numpy
 matplotlib
@@ -153,14 +177,18 @@ joblib
 
 ## 👨‍💻 Author
 
-**Pankaj Kumar**
+**Pankaj**
 
-GitHub:
+**GitHub**
+
 https://github.com/Pankaj70768
 
-LinkedIn:
+**LinkedIn**
+
 https://www.linkedin.com/in/pankaj-kumar-378b4229b
 
 ---
 
-⭐ If you like this project, don't forget to Star this repository!
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
